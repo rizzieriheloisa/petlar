@@ -1,0 +1,610 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PetLar | Seu pet é parte da família</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        
+<div class="logo">
+    <img src="fotos-petlar/logo-petlar.jpeg.jpeg" alt="Logo PetLar">
+</div>
+
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#explorar">Explorar</a>
+            <a href="#petsync">PetSync</a>
+            <a href="#beneficios">Passaporte Pet</a>
+            <a href="#loja">Loja</a>
+            <a href="#meus-pets">Meus Pets</a>
+            <a href="#parcerias">Parceiros 💜</a>
+
+        </nav>
+
+        <button class="botao-login" type="button">
+            Entrar
+        </button>
+    </header>
+
+    <!-- PÁGINA INICIAL -->
+    <main>
+        <section id="inicio" class="hero">
+
+            <div class="hero-texto">
+
+                <h1>
+                    Onde seu pet é mais que
+                    bem-vindo.
+                    <span>É parte da família.</span>
+                </h1>
+
+                <p>
+                    Descubra restaurantes, hotéis,
+                    passeios, clínicas veterinárias
+                    e experiências incríveis para
+                    aproveitar com seu melhor amigo.
+                </p>
+
+                <a href="#explorar" class="botao-principal">
+                    Explorar lugares
+                </a>
+
+            </div>
+
+            
+<div class="hero-imagem">
+    <img
+        src="fotos-petlar/mascote-petlar.jpeg.jpeg"
+        alt="Mascote verde do PetLar"
+    >
+</div>
+
+
+        </section>
+
+        <!-- CATEGORIAS -->
+        <section id="explorar" class="explorar">
+
+            <h2>O que você procura?</h2>
+
+            <p>
+                Encontre o lugar perfeito
+                para você e seu pet.
+            </p>
+
+<div class="barra-pesquisa">
+    <input
+        type="search"
+        id="pesquisa"
+        placeholder="Busque restaurantes, hotéis, veterinários..."
+    >
+
+    <button type="button" id="botao-pesquisar">
+        Buscar 🔍
+    </button>
+</div>
+
+<div id="resultado-pesquisa"></div>
+
+            <div class="categorias">
+
+               
+<div class="categoria" data-categoria="restaurantes">
+    <span>🍽️</span>
+    <h3>Restaurantes</h3>
+</div>
+
+<div class="categoria" data-categoria="hoteis">
+    <span>🏨</span>
+    <h3>Hotéis</h3>
+</div>
+
+<div class="categoria" data-categoria="passeios">
+    <span>🐾</span>
+    <h3>Passeios</h3>
+</div>
+
+<div class="categoria" data-categoria="veterinarios">
+    <span>🩺</span>
+    <h3>Veterinários</h3>
+</div>
+
+<div class="categoria" data-categoria="petshops">
+    <span>🛍️</span>
+    <h3>Pet Shops</h3>
+</div>
+
+<div class="categoria" data-categoria="convenios">
+    <span>💚</span>
+    <h3>Convênios</h3>
+</div>
+
+    </div> <!-- Fecha a div categorias -->
+
+</section> <!-- Fecha a seção explorar -->
+
+
+<!-- CATÁLOGO DE ESTABELECIMENTOS -->
+
+<section id="estabelecimentos" class="estabelecimentos">
+
+    <div class="titulo-secao">
+        <h2>Descubra lugares para seu pet 🐾</h2>
+        <p>
+            Explore estabelecimentos e serviços
+            preparados para receber seu melhor amigo.
+        </p>
+    </div>
+
+    <div class="filtros-estabelecimentos">
+
+        <input
+            type="search"
+            id="buscar-estabelecimento"
+            placeholder="Pesquisar estabelecimentos..."
+        >
+
+        <select id="filtro-categoria">
+            <option value="todos">Todas as categorias</option>
+            <option value="restaurantes">Restaurantes</option>
+            <option value="hoteis">Hotéis</option>
+            <option value="veterinarios">Veterinários</option>
+            <option value="petshops">Pet Shops</option>
+        </select>
+
+    </div>
+
+    <div class="lista-estabelecimentos" id="lista-estabelecimentos">
+
+        <article class="card-estabelecimento"
+                 data-categoria="restaurantes">
+
+            <div class="card-foto">
+    <img src="fotos-petlar/cafe.png.png" alt="Cafeteria pet-friendly">
+</div>
+
+            <div class="card-conteudo">
+                <span class="card-tipo">Cafeteria</span>
+                <h3>Café Jardim Pet</h3>
+                <p>📍 Bragança Paulista - SP</p>
+                <p>⭐ 4,8 · Aceita pets</p>
+                <button class="botao-detalhes">
+                    Ver detalhes
+                </button>
+                <button class="botao-favorito" type="button" aria-pressed="false">
+    ♡ Favoritar
+</button>
+            </div>
+
+        </article>
+
+        <article class="card-estabelecimento"
+                 data-categoria="hoteis">
+
+            <div class="card-foto">
+    <img src="fotos-petlar/hotel.png" alt="Hotel pet-friendly">
+</div>
+
+            <div class="card-conteudo">
+                <span class="card-tipo">Hospedagem</span>
+                <h3>Hotel Patinhas</h3>
+                <p>📍 Serra Negra - SP</p>
+                <p>⭐ 4,9 · Hospedagem pet</p>
+                <button class="botao-detalhes">
+                    Ver detalhes
+                </button>
+                <button class="botao-favorito" type="button" aria-pressed="false">
+    ♡ Favoritar
+</button>
+            </div>
+
+        </article>
+
+        <article class="card-estabelecimento"
+                 data-categoria="veterinarios">
+
+           <div class="card-foto">
+    <img src="fotos-petlar/clinica.png" alt="Clínica veterinária">
+</div>
+
+            <div class="card-conteudo">
+                <span class="card-tipo">Veterinária</span>
+                <h3>Clínica Vida Pet</h3>
+                <p>📍 Amparo - SP</p>
+                <p>⭐ 4,7 · Cuidados veterinários</p>
+                <button class="botao-detalhes">
+                    Ver detalhes
+                </button>
+                <button class="botao-favorito" type="button" aria-pressed="false">
+    ♡ Favoritar
+</button>
+            </div>
+
+        </article>
+
+        <article class="card-estabelecimento"
+                 data-categoria="petshops">
+
+           <div class="card-foto">
+    <img src="fotos-petlar/petshop.png" alt="Pet shop">
+</div>
+
+            <div class="card-conteudo">
+                <span class="card-tipo">Pet Shop</span>
+                <h3>Mundo das Patinhas</h3>
+                <p>📍 Bragança Paulista - SP</p>
+                <p>⭐ 4,8 · Produtos e banho</p>
+                <button class="botao-detalhes">
+                    Ver detalhes
+                </button>
+                <button class="botao-favorito" type="button" aria-pressed="false">
+    ♡ Favoritar
+</button>
+            </div>
+
+        </article>
+
+    </div>
+
+    <p id="mensagem-sem-resultados" hidden>
+        Nenhum estabelecimento encontrado.
+    </p>
+
+</section>
+
+<!-- PLANO PREMIUM -->
+
+<!-- PETSYNC: SAÚDE E BEM-ESTAR -->
+
+<section id="petsync" class="petsync">
+
+    <div class="titulo-secao">
+        <h2>PetSync 💎</h2>
+        <p>
+            Tecnologia e cuidado para quem faz
+            parte da sua família.
+        </p>
+    </div>
+
+    <div class="painel-petsync">
+
+        <div class="petsync-selecao">
+            <h3>Meu painel de saúde 🐾</h3>
+
+            <label for="petsync-pet">
+                Selecione seu pet:
+            </label>
+
+            <select id="petsync-pet">
+                <option value="">
+                    Selecione um pet cadastrado
+                </option>
+            </select>
+
+            <div id="petsync-perfil"></div>
+        </div>
+
+        <div class="petsync-funcionalidades">
+
+            <div class="petsync-card">
+                <h3>💉 Carteira de vacinação</h3>
+                <p>
+                    Organize as vacinas e acompanhe
+                    as próximas doses.
+                </p>
+
+                <form id="form-vacina">
+                    <input
+                        type="text"
+                        id="vacina-nome"
+                        placeholder="Nome da vacina"
+                        required
+                    >
+
+                    <label for="vacina-data">
+                        Data da aplicação:
+                    </label>
+
+                    <input
+                        type="date"
+                        id="vacina-data"
+                        required
+                    >
+
+                    <button type="submit">
+                        Adicionar vacina
+                    </button>
+                </form>
+
+                <div id="lista-vacinas"></div>
+            </div>
+
+            <div class="petsync-card">
+                <h3>💚 Humor e bem-estar</h3>
+                <p>Como seu pet está hoje?</p>
+
+                <div class="petsync-humores">
+                    <button type="button" data-humor="Feliz">
+                        😍 Feliz
+                    </button>
+
+                    <button type="button" data-humor="Tranquilo">
+                        😌 Tranquilo
+                    </button>
+
+                    <button type="button" data-humor="Cansado">
+                        😴 Cansado
+                    </button>
+
+                    <button type="button" data-humor="Triste">
+                        😢 Triste
+                    </button>
+                </div>
+
+                <p id="petsync-humor-atual">
+                    Nenhum humor registrado.
+                </p>
+            </div>
+
+            <div class="petsync-card">
+                <h3>📅 Lembretes</h3>
+                <p>
+                    Organize consultas, vacinas
+                    e outros cuidados.
+                </p>
+
+                <form id="form-lembrete">
+                    <input
+                        type="text"
+                        id="lembrete-descricao"
+                        placeholder="Ex.: Consulta veterinária"
+                        required
+                    >
+
+                    <input
+                        type="date"
+                        id="lembrete-data"
+                        required
+                    >
+
+                    <button type="submit">
+                        Adicionar lembrete
+                    </button>
+                </form>
+
+                <div id="lista-lembretes"></div>
+            </div>
+
+            <div class="petsync-card">
+                <h3>🏷️ Identificação inteligente</h3>
+
+                <p>
+                    Em breve, cada pet poderá ter
+                    uma identificação com QR Code
+                    conectada ao seu perfil.
+                </p>
+
+                <span class="petsync-premium">Recurso PetSync Premium 💎</span>
+                <div id="petsync-qr" class="qr-demo"></div>
+                <p class="nota-demo">QR de demonstração. Não contém dados pessoais nem identificação real.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <section id="beneficios" class="modulo-passaporte">
+ <div class="titulo-secao"><span class="eyebrow">RECOMPENSAS PETLAR</span><h2>Passaporte Pet 🐾</h2><p>Cada experiência merece uma recompensa. Acumule pontos e desbloqueie vantagens.</p></div>
+ <div class="passaporte-layout">
+  <div class="passaporte-painel"><span class="eyebrow">SEU PASSAPORTE</span><h3>Clube de vantagens 💚</h3><div class="passaporte-pontos"><strong id="passaporte-pontos">0</strong><span>pontos disponíveis</span></div><div class="progresso-externo"><div id="passaporte-barra"></div></div><p id="passaporte-nivel">Nível: Explorador</p><button id="ganhar-pontos" type="button" class="btn-verde">Simular visita pet-friendly · +50 pontos</button><p class="nota-demo">Demonstração: visitas e pontos simulados, sem validação de parceiros.</p></div>
+  <div class="recompensas"><h3>Troque seus pontos por benefícios</h3><div id="lista-recompensas" class="grade-recompensas"></div><h4>Histórico de atividades</h4><div id="historico-passaporte" class="historico-lista"></div></div>
+ </div>
+</section>
+
+        <section id="loja" class="modulo-loja">
+ <div class="titulo-secao"><span class="eyebrow">ESCOLHIDOS COM CARINHO</span><h2>PetLar Store 🛍️</h2><p>Acessórios e brinquedos para tornar cada dia mais especial.</p></div>
+ <div class="loja-barra"><div class="loja-filtros"><button type="button" data-filtro-loja="todos" class="ativo">Todos</button><button type="button" data-filtro-loja="brinquedos">Brinquedos</button><button type="button" data-filtro-loja="acessorios">Acessórios</button><button type="button" data-filtro-loja="cuidados">Cuidados</button></div><button type="button" id="abrir-carrinho" class="btn-verde">🛒 Carrinho (<span id="carrinho-contador">0</span>)</button></div>
+ <div id="produtos-loja" class="produtos-loja"></div>
+ <div id="carrinho-painel" class="carrinho-painel" hidden><div class="carrinho-topo"><h3>Seu carrinho 🛒</h3><button type="button" id="fechar-carrinho" aria-label="Fechar carrinho">×</button></div><div id="carrinho-itens"></div><p class="carrinho-total">Total: <strong id="carrinho-total">R$ 0,00</strong></p><button type="button" id="finalizar-pedido" class="btn-verde">Simular finalização do pedido</button><p class="nota-demo">Demonstração acadêmica. Nenhum pagamento ou pedido real é realizado.</p></div>
+</section>
+        
+<!-- ÁREA MEU PETLAR -->
+
+<section id="meus-pets" class="meus-pets">
+
+    <div class="titulo-secao">
+        <h2>Meus Pets 🐾</h2>
+        <p>
+            Cadastre seus melhores amigos e mantenha
+            as informações deles organizadas.
+        </p>
+    </div>
+
+    <div class="area-cadastro-pet">
+
+        <form id="form-pet" class="form-pet">
+
+            <h3>Cadastrar meu pet</h3>
+
+            <input
+                type="text"
+                id="pet-nome"
+                placeholder="Nome do pet"
+                maxlength="60"
+                required
+            >
+
+            <select id="pet-especie" required>
+                <option value="">Selecione a espécie</option>
+                <option value="Cachorro">Cachorro</option>
+                <option value="Gato">Gato</option>
+                <option value="Outro">Outro</option>
+            </select>
+
+            <input
+                type="text"
+                id="pet-raca"
+                placeholder="Raça (opcional)"
+                maxlength="60"
+            >
+
+            <input
+                type="number"
+                id="pet-idade"
+                placeholder="Idade em anos"
+                min="0"
+                max="100"
+                required
+            >
+<label for="pet-foto">Foto do pet (opcional)</label>
+
+<input
+    type="file"
+    id="pet-foto"
+    accept="image/png, image/jpeg, image/webp"
+>
+            <button type="submit" class="botao-principal">
+                Cadastrar pet
+            </button>
+
+        </form>
+
+        <div class="area-pets-cadastrados">
+            <h3>Meus companheiros 💚</h3>
+
+            <div id="lista-pets"></div>
+
+            <p id="sem-pets">
+                Você ainda não cadastrou nenhum pet.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- JANELA DE DETALHES DO ESTABELECIMENTO -->
+
+<div id="modal-estabelecimento" class="modal" hidden>
+
+    <div class="modal-conteudo"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="modal-nome">
+
+        <button
+            id="fechar-modal"
+            class="fechar-modal"
+            type="button"
+            aria-label="Fechar detalhes"
+        >
+            &times;
+        </button>
+
+        <img
+            id="modal-imagem"
+            src=""
+            alt="Foto do estabelecimento"
+        >
+
+        <div class="modal-informacoes">
+
+            <span id="modal-categoria"></span>
+
+            <h2 id="modal-nome"></h2>
+
+            <p id="modal-localizacao"></p>
+
+            <p id="modal-avaliacao"></p>
+
+            <h3>Sobre o estabelecimento</h3>
+            <p id="modal-descricao"></p>
+
+            <h3>Informações para seu pet 🐾</h3>
+            <p id="modal-regras"></p>
+
+            <button
+                id="modal-favorito"
+                class="botao-favorito"
+                type="button"
+            >
+                ♡ Favoritar
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <div id="modal-login" class="modal" hidden><div class="modal-conteudo login-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-login"><button type="button" id="fechar-login" class="fechar-modal" aria-label="Fechar">&times;</button><div class="modal-informacoes"><span class="eyebrow">ACESSO DEMONSTRATIVO</span><h2 id="titulo-login">Bem-vindo ao PetLar 💚</h2><p>Experimente uma simulação de perfil. Não criamos contas reais nem armazenamos senhas.</p><form id="form-login-demo"><label for="nome-login">Como podemos chamar você?</label><input id="nome-login" maxlength="50" required placeholder="Seu nome"><button type="submit" class="btn-verde">Entrar na demonstração</button></form><button type="button" id="sair-login-demo" class="link-sair">Sair da demonstração</button></div></div></div>
+    <footer>
+        <p>PetLar © 2026</p>
+        <p>Onde seu pet é parte da família. 💚</p>
+   
+<section id="parcerias" class="parcerias">
+    <div class="parceria-conteudo">
+
+        <span class="parceria-etiqueta">
+            PARCEIROS PETLAR
+        </span>
+
+        <h2>Juntos pelo bem-estar do seu pet 💜</h2>
+
+        <h3>Conheça a ReabilitaPet</h3>
+
+        <p>
+            A ReabilitaPet tem como propósito promover
+            a reabilitação, o alívio da dor e a qualidade
+            de vida de cães e gatos, oferecendo cuidado,
+            técnica e muito carinho.
+        </p>
+
+        
+<div class="parceria-beneficios">
+    <h3>Benefícios exclusivos da parceria 🎁</h3>
+
+    <div class="desconto-parceria">
+        <h4>💜 30% OFF — ReabilitaPet</h4>
+        <p>
+            Nos primeiros 3 meses, aproveite
+            30% de desconto nos serviços da
+            ReabilitaPet.
+        </p>
+    </div>
+
+    <div class="desconto-parceria">
+        <h4>💚 20% OFF — PetLar</h4>
+        <p>
+            Nos 3 meses seguintes, aproveite
+            20% de desconto nos serviços
+            da PetLar.
+        </p>
+    </div>
+</div>
+
+
+    </div>
+</section>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
